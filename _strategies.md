@@ -9,7 +9,7 @@ Detecting and preventing overfitting in a DeepLabCut (DLC) model are crucial ste
 
 ## Strategies to Avoid Overfitting
 
-**Data Augmentation:** Increase the diversity of your training data (there are some transformations that you could consider doing on your videos). This can help the model learn more generalized features rather than memorizing the training data. When creating training datasets there are a [few options]( https://github.com/DeepLabCut/DeepLabCut/wiki/DOCSTRINGS#create_training_dataset) of augmentation methods to use.
+**Data Augmentation:** Increase the diversity of your training data (there are some transformations that you could consider doing on your videos). This can help the model learn more generalized features rather than memorizing the training data. When creating training datasets there are a [few options]( https://github.com/DeepLabCut/DeepLabCut/wiki/DOCSTRINGS#create_training_dataset)  for augmentation methods to use.  Check this [ flipping-keypoint augmentation example](https://deeplabcut.github.io/DeepLabCut/docs/recipes/flip_and_rotate.html)
 
 **Using an intermediate snapshot:** To identify the optimal snapshot (the one with the best performance) specify 'all' in the snapshots section of the config.yaml file.
 
