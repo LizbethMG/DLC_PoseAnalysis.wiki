@@ -16,7 +16,7 @@ Analyzing videos with DeepLabcut for pose estimation involves several steps to e
 5.  **Cross-Validation**
 > Definition: A technique to assess how the model will generalize to an independent dataset.
 > How to Use: Perform cross-validation by splitting your annotated dataset into training and testing subsets. A model that performs well on both training and testing data is considered more reliable.
-6.**Visual Inspection (Super important!)**
+6. **Visual Inspection (Super important!)**
 > Definition: Manually checking the overlaid predicted poses on the video frames.
 > How to Use: Visually inspect a subset of video frames to ensure that the model's predictions match the actual poses and movements of the subjects. This qualitative assessment can help identify issues not evident through quantitative metrics.
 7. **Reproducibility**
