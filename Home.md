@@ -1,8 +1,9 @@
 Welcome to the DLC_PoseAnalysis wiki!
 
-Documentation useful for DLC post-analysis projects.  
+This resource provides essential documentation for post-analysis projects using DeepLabCut (DLC) results.
 
-1. How to ensure a reliable Pose Analysis from DeepLabCut [Read more](_reliable_pose_analysis)
-
+Before using DLC results: 
+1. Ensuring Reliable Pose Analysis with DeepLabCut [Read more](_reliable_pose_analysis)
+2. My DLC results are not very accurate. What can I do? [Read more](_strategies)
 
 Lizbeth MG
