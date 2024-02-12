@@ -9,13 +9,13 @@ Detecting and preventing overfitting in a DeepLabCut (DLC) model are crucial ste
 
 ## Strategies to Avoid Overfitting
 
-Data Augmentation: Increase the diversity of your training data (there are some transformations that you could consider doing on your videos). This can help the model learn more generalized features rather than memorizing the training data.
+**Data Augmentation:** Increase the diversity of your training data (there are some transformations that you could consider doing on your videos). This can help the model learn more generalized features rather than memorizing the training data. When creating training datasets there are a [few options]( https://github.com/DeepLabCut/DeepLabCut/wiki/DOCSTRINGS#create_training_dataset) of augmentation methods to use.
 
-Early Stopping: --
+**Using an intermediate snapshot:** To identify the optimal snapshot (the one with the best performance) specify 'all' in the snapshots section of the config.yaml file.
 
-Increase Training Data: More data can help the model learn better generalizations. If possible, add more varied and representative data to your training set.
+**Increase Training Data:** More data can help the model learn better generalizations. If possible, add more varied and representative data to your training set.
 
-Fine-tuning and Transfer Learning: Start with a pre-trained model and fine-tune it on your specific task. Pre-trained models have already learned general features, which can reduce the risk of overfitting on your specific dataset.
+**Fine-tuning and Transfer Learning:** Start with a pre-trained model and fine-tune it on your specific task. Pre-trained models have already learned general features, which can reduce the risk of overfitting on your specific dataset.
 
 If your model performs poorly on new videos, you can try extracting poorly tracked outlier frames and refine them manually to feed them back to the training dataset for a new round of training. 
 
