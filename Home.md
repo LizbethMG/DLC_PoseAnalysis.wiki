@@ -7,6 +7,6 @@ Before using DLC results:
 2. My DLC results are not very accurate. What can I do? [Read more](_strategies)
 
 Useful links: 
-*  Tutorials and cookbook ([Read more](https://deeplabcut.github.io/DeepLabCut/docs/tutorial.html))
-
+*  Deeplabcut's Tutorials and cookbook ([Read more](https://deeplabcut.github.io/DeepLabCut/docs/tutorial.html))
+* List of [Open-source software ](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2023.1149027/full) for automated rodent behavioral analysis (until 04 / 2023) 
 Lizbeth MG
