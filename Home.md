@@ -6,7 +6,7 @@ At one point I felt like that the stars ⭐ needed to align perfectly to get Dee
 Things to do in THIS order:
 1. Take note on your GPU model --> The easiest way is through [Windows Device Manager](https://www.avast.com/c-check-graphics-card#:~:text=FAQs-,What%20graphics%20card%20do%20I%20have%3F,GPU%20will%20appear%20right%20below.) (Link in French)
 
-2. Knowing your GPU model, now install the NVIDIA driver from the [NVIDIA Website](https://www.nvidia.fr/Download/index.aspx?lang=fr) --> Pretty straightforward, select your GPU model, windows version, download and install. 
+2. Knowing your GPU model, you can now install the NVIDIA driver from the [NVIDIA Website](https://www.nvidia.fr/Download/index.aspx?lang=fr) --> Pretty straightforward, select your GPU model, windows version, download and install. 
 3. Take note on our NVIDIA Driver version for Windows and the maximum CUDA version it supports. <br>
   To check the driver version you have type in the terminal `nvidia-smi`.This command provides information about the NVIDIA GPU devices installed on your system. The NVIDIA driver version will be a number at the top of the table (for example: NVIDIA-SMI 546.12).
  This command, will also display a CUDA version which is NOT necessarily the version installed, but rather the MAXIMUM version of CUDA that your installed NVIDIA driver supports. Take note of this version. 
