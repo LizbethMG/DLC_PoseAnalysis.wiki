@@ -19,7 +19,8 @@ Things to do in THIS order:
   Now, how do I know what versions to install and in what order? : <br>
   -->  **Visual Studio Installation**. Take a look at [this website](https://docs.nvidia.com/deeplearning/cudnn/latest/reference/support-matrix.html#cudnn-versions-windows). 
   Look for your driver version for Windows (retrieved in STEP 3) and find the matching list of CUDA Toolkit Version.
-  Look for the Visual Studio version that you need. For example if my NVIDIA Driver Version = 546.12 I see that I can install CUDA version up to 12.4 (as confirmed in STEP 3) and that Visual Studio 2022 and 2019 support the versions of CUDA 12.x -11.8, therefore Visual Studio 2022 would be my install option. Be aware that Microsoft do not allow older versions of Visual Studio download in the Community edition (free version) and only provides the latest version (apparently it is possible to get access by joining Visual Studio Dev Essentials or eventually [rollback](https://devblogs.microsoft.com/visualstudio/introducing-visual-studio-rollback/)to a previous installed version). You can now go ahead and install [Visual Studio Community Edition here](https://visualstudio.microsoft.com/fr/vs/community/) and, when installing, select _Desktop development with C++_
+  Look for the Visual Studio version that you need. For example if my NVIDIA Driver Version = 546.12 I see that I can install CUDA version up to 12.4 (as confirmed in STEP 3) and that Visual Studio 2022 and 2019 support the versions of CUDA 12.x -11.8, therefore Visual Studio 2022 would be my install option. Be aware that Microsoft do not allow older versions of Visual Studio download in the Community edition (free version) and only provides the latest version (apparently it is possible to get access by joining Visual Studio Dev Essentials or eventually [rollback](https://devblogs.microsoft.com/visualstudio/introducing-visual-studio-rollback/)to a previous installed version). You can now go ahead and install [Visual Studio Community Edition here](https://visualstudio.microsoft.com/fr/vs/community/) and, when installing, select _Desktop development with C++_ <br>
+
   --> **CUDA installation**. You can now find the CUDA version you need from the [CUDA Toolkit Archive](https://developer.nvidia.com/cuda-toolkit-archive). When installing, choose the _Express_ installation. 
 
    As a personal preference I tend not to install the hottest latest version of software, unless they have been available for a while (latest version may have new, untested features or bugs) and instead I prefer installing the previous more established version that is likely to be more stable and reliable. <br>
@@ -42,6 +43,15 @@ Configurations I have managed to install:
 * * Deeplabcut version: 2.2rc1
 * * Cudatoolkit: 10.2.89 with Visual Studio 2019 previously installed.
 * * cudnn: 7.6.5.32
+
+*  Config 2
+* * GPU model: NVIDIA GeForce rtx 4080
+* * NVIDIA driver version: 
+* * Operating System: 
+* * Python version: 
+* * Deeplabcut version: 
+* * Cudatoolkit: 10.2.89 with Visual Studio 2022 previously installed.
+* * cudnn: 
 
 This resource provides some essential documentation I have gathered for post-analysis projects using DeepLabCut (DLC) results.
 
