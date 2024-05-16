@@ -1,7 +1,7 @@
 Welcome to my DLC_PoseAnalysis wiki!
 
 ## GPU DeepLabCut install
-I have felt that the stars⭐ needed to align perfectly to get DeepLabCut installed for GPU usage. Okay, maybe not the stars, but a bunch of other things do need to match up! To save you from this cosmic struggle (and as a self-reminder), I've compiled a list of instructions that have worked for me, and that probably will work for you too if you work _under Windows and have an NVIDIA GPU_.
+At one point I felt like that the stars ⭐ needed to align perfectly to get DeepLabCut installed for GPU usage. Okay, I'm exaggerating maybe not the stars, but a bunch of other things do need to match up! To save you from this cosmic struggle (and as a self-reminder), I've compiled a list of instructions that have worked for me, and that probably will work for you too if you work _under Windows and have an NVIDIA GPU_.
 
 Things to do in THIS order:
 1. Take note on your GPU model --> The easiest way is through [Windows Device Manager](https://www.avast.com/c-check-graphics-card#:~:text=FAQs-,What%20graphics%20card%20do%20I%20have%3F,GPU%20will%20appear%20right%20below.) (Link in French)
