@@ -25,7 +25,7 @@ Things to do in THIS order:
 
    As a personal preference I tend not to install the hottest latest version of software, unless they have been available for a while (latest version may have new, untested features or bugs) and instead I prefer installing the previous more established version that is likely to be more stable and reliable. <br>
 
-  -->**Add CUDA to Path**. Take note on this [TensorFlow page](https://www.tensorflow.org/install/source?hl=fr) the tested build configurations for Windows (TensorFlow, Python and Cuda version) 
+  -->**Add CUDA to Path**. Take note on this [TensorFlow page](https://www.tensorflow.org/install/source?hl=fr#tested_build_configurations) the tested build configurations for Windows (TensorFlow, Python and Cuda version) 
   Press the Windows Key and search for "env". Select "Edit the system environment variables" from the results. Click on "Environment Variables…". In the System variables section, select PATH and click "Edit…". If PATH is not listed, click "New" to create it. Add the following directories to the PATH:(Replace the version number with the one you installed):
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\bin` <br>
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\libnvvp` <br>
@@ -46,7 +46,7 @@ Configurations I have managed to install:
 
 *  Config 2
 * * GPU model: NVIDIA GeForce rtx 4080
-* * NVIDIA driver version: 
+* * NVIDIA driver version: 522.22
 * * Operating System: 
 * * Python version: 
 * * Deeplabcut version: 
