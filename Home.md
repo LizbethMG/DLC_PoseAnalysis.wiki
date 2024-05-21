@@ -1,6 +1,6 @@
 Welcome to my DLC_PoseAnalysis wiki!
 
-## GPU DeepLabCut install
+## GPU DeepLabCut install (Under Windows and with NVIDIA GPU)
 At one point I felt like that the stars ⭐ needed to align perfectly to get DeepLabCut installed for GPU usage. Okay, I'm exaggerating maybe not the stars, but a bunch of other things do need to match up! To save you from this cosmic struggle (and as a self-reminder), I've compiled a list of instructions that have worked for me, and that probably will work for you too if you work _under Windows and have an NVIDIA GPU_.
 
 Things to do in THIS order:
@@ -34,25 +34,78 @@ Things to do in THIS order:
 
   -->**Restart your computer**. 
 
-Configurations I have managed to install:
+***
+
+## **Install DLC**.
+**IMPORTANT CONSIDERATION:** <br>
+According to your Tensorflow version you will need to follow a specific path: <br>
+
+### 1. Your required Tensorflow version >= TensorFlow 2.11 & Python version <= 3.10** <br>
+  Copied from the [Tensorflow website](https://www.tensorflow.org/install/pip#windows-native_1) (May, 2024):
+
+> TensorFlow 2.10 was the last TensorFlow release that supported GPU on native-Windows.
+  _Starting with TensorFlow 2.11, you will need to install [TensorFlow in WSL2](https://tensorflow.org/install/pip#windows-%5Bwsl2%5D), or install tensorflow-cpu and, optionally, try the [TensorFlow-DirectML-Plugin](https://github.com/microsoft/tensorflow-directml-plugin#tensorflow-directml-plugin-)._ <br>
+  _Tensorflow-directml-plugin isn't supported for version 3.11 and later. More info [HERE](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-tensorflow-plugin) <br>_
+
+#### Option 1 Install with Tensorflow-DirectML-Plugin
+
+`conda create -n deeplabcut-gpu python=[replace with version number]` <br>
+`conda activate deeplabcut-gpu` <br>
+`python -m pip install tensorflow-cpu==[replace by your choice version number]` or `pip install tensorflow-cpu` for last version <br>
+`python -m pip install tensorflow-directml-plugin`  
+`python -m pip install 'deeplabcut[gui]` <br>
+
+#### Option 2 Install with in WSL2
+TODO: I haven't tested this option but check this [LINK](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl)
+
+### 2. Your required Tensorflow version <= TensorFlow 2.10  <br>
+
+If this is your case do instead: 
+
+`conda create -n deeplabcut-gpu python=[replace with version number]` <br>
+`conda activate deeplabcut-gpu` <br>
+`python -m pip install tensorflow==[replace by your version number]` <br>
+`python -m pip install 'deeplabcut[gui]` <br>
+
+**USEFUL commands** <br>
+* Remove environement: `conda env remove --name [replace by env name]`
+
+**Test your install** <br>
+
+Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your install and open the Task Manager on WIndows to monitor at the same time your GPU progress.
+
+**Troubleshooting while using the testscript.py** <br>
+Errors you might find under Windows and with the original testscript.py:
+* FileNotFoundError: File /Users/...  .h5 does not exist >> `conda install -c conda-forge ffmpeg`
+* GPU timeout error >> `pip install tensorflow-directml --upgrade` More info [HERE](https://github.com/microsoft/tensorflow-directml/blob/directml/tensorflow/docs/Troubleshooting-Timeouts.md)
+* AttributeError of testscript: module ‘matplotlib.cm’ has no attribute ‘get_cmap’ >> `pip install matplotlib==3.7.3`
+
+
+***
+
+## Configurations I have managed to install:
 *  Config 1
-* * GPU model: NVIDIA Quadro P1000
-* * NVIDIA driver version: 546.12, type DCH
-* * Operating System: Wndows 10 Professionnel
-* * Python version: 3.7.10
-* * Deeplabcut version: 2.2rc1
-* * Cudatoolkit: 10.2.89 with Visual Studio 2019 previously installed.
-* * cudnn: 7.6.5.32
+   * GPU model: NVIDIA Quadro P1000
+   * NVIDIA driver version: 546.12, type DCH
+   * Operating System: Wndows 10 Professionnel
+   * Python version: 3.7.10
+   * Deeplabcut version: 2.2rc1
+   * Cudatoolkit: 10.2.89 with Visual Studio 2019 previously installed.
+   * cudnn: 7.6.5.32
 
 *  Config 2
-* * GPU model: NVIDIA GeForce rtx 4080
-* * NVIDIA driver version: 522.22
-* * Operating System: 
-* * Python version: 
-* * Deeplabcut version: 
-* * Cudatoolkit: 10.2.89 with Visual Studio 2022 previously installed.
-* * cudnn: 
+   * GPU model: NVIDIA GeForce rtx 4080
+   * NVIDIA driver version: 552.22
+   * Operating System: Windows 10 Professionnel
+   * Python version: 3.9
+   * Tensorflow: tensorflow-cpu 2.16.1 + tensorflow-directml-plugin
+   * Deeplabcut version: 2.3.9
+   * Cudatoolkit: 12.3 with Visual Studio 2022 previously installed.
+   * cudnn: 
 
+***
+
+# POST ANALYSIS
 This resource provides some essential documentation I have gathered for post-analysis projects using DeepLabCut (DLC) results.
 
 ## Before using DLC results: 
