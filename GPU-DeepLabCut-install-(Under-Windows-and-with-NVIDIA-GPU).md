@@ -100,7 +100,7 @@ The next steps assume you have already Anaconda installed. Open Anaconda prompt 
 `conda activate deeplabcut-gpu` <br>
 `python -m pip install tensorflow-cpu==[replace by your choice version number]` or `pip install tensorflow-cpu` for last version <br>
 `python -m pip install tensorflow-directml-plugin`  
-`python -m pip install 'deeplabcut[gui]' <br>
+`python -m pip install deeplabcut[gui]` <br>
 
 #### Option 2 Install with in WSL2
 TODO: I haven't tested this option but check this [LINK](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-cuda-in-wsl)
@@ -121,7 +121,7 @@ Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your in
 ## VII. Run the software
 Simply activate the environment that you created and run the main script: 
 `conda activate deeplabcut-gpu` <br>
-`python -m deeplabcut <br>
+`python -m deeplabcut` <br>
 
 **Troubleshooting ** <br>
 Errors you might find under Windows and with the original testscript.py:
