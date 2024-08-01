@@ -123,7 +123,7 @@ Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your in
 `conda activate deeplabcut-gpu` <br>
 `python -m deeplabcut` <br>
 
-** Troubleshooting ** <br>
+**Troubleshooting** <br>
 Errors you might find under Windows and with the original testscript.py:
 * FileNotFoundError: File /Users/...  .h5 does not exist >> `conda install -c conda-forge ffmpeg`
 * GPU timeout error >> `pip install tensorflow-directml --upgrade` More info [HERE](https://github.com/microsoft/tensorflow-directml/blob/directml/tensorflow/docs/Troubleshooting-Timeouts.md)
