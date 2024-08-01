@@ -119,11 +119,11 @@ If this is your case do instead:
 Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your install and open the Task Manager on Windows to monitor at the same time your GPU progress. This step uses a test script (not the GUI).
 
 ## VII. Run the software
-Simply activate the environment that you created and run the main script: 
+✨Simply activate the environment that you created and run the main script: 
 `conda activate deeplabcut-gpu` <br>
 `python -m deeplabcut` <br>
 
-**Troubleshooting ** <br>
+** Troubleshooting ** <br>
 Errors you might find under Windows and with the original testscript.py:
 * FileNotFoundError: File /Users/...  .h5 does not exist >> `conda install -c conda-forge ffmpeg`
 * GPU timeout error >> `pip install tensorflow-directml --upgrade` More info [HERE](https://github.com/microsoft/tensorflow-directml/blob/directml/tensorflow/docs/Troubleshooting-Timeouts.md)
