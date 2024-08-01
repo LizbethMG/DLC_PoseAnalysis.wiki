@@ -112,11 +112,16 @@ If this is your case do instead:
 `conda create -n deeplabcut-gpu python=[replace with version number]` <br>
 `conda activate deeplabcut-gpu` <br>
 `python -m pip install tensorflow==[replace by your version number]` <br>
-`python -m pip install 'deeplabcut[gui]' <br>
+`python -m pip install deeplabcut[gui] <br>
 
 <a id="item-six"></a>
 ## VI. Test Your Installation
-Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your install and open the Task Manager on Windows to monitor at the same time your GPU progress. This step uses a test script (not the GUI). 
+Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your install and open the Task Manager on Windows to monitor at the same time your GPU progress. This step uses a test script (not the GUI).
+
+## VII. Run the software
+Simply activate the environment that you created and run the main script: 
+`conda activate deeplabcut-gpu` <br>
+`python -m deeplabcut <br>
 
 **Troubleshooting ** <br>
 Errors you might find under Windows and with the original testscript.py:
@@ -126,7 +131,7 @@ Errors you might find under Windows and with the original testscript.py:
 
 <a id="item-seven"></a>
 ## VII. Configuration Examples
-Configurations I have managed to install:
+Configurations I have managed to install following these instructions:
 *  Config 1
    * GPU model: NVIDIA Quadro P1000
    * NVIDIA driver version: 546.12, type DCH
@@ -144,6 +149,16 @@ Configurations I have managed to install:
    * Tensorflow: tensorflow-cpu 2.16.1 + tensorflow-directml-plugin
    * Deeplabcut version: 2.3.9
    * Cudatoolkit: 12.3 with Visual Studio 2022 previously installed.
-   * cudnn: 
+   
+
+*  Config 3
+   * GPU model: NVIDIA Quadro RTX 4000
+   * NVIDIA driver version: 552.86 
+   * Operating System: Windows 10 Professionnel
+   * Python version: 3.10
+   * Tensorflow: tensorflow-cpu 2.16.1 + tensorflow-directml-plugin
+   * Deeplabcut version: 2.3.10.
+   * Cudatoolkit: 12.3 with Visual Studio 2022 previously installed.
+
 
 ***
