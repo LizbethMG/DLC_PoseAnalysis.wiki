@@ -112,7 +112,7 @@ If this is your case do instead:
 `conda create -n deeplabcut-gpu python=[replace with version number]` <br>
 `conda activate deeplabcut-gpu` <br>
 `python -m pip install tensorflow==[replace by your version number]` <br>
-`python -m pip install deeplabcut[gui] <br>
+`python -m pip install deeplabcut[gui]` <br>
 
 <a id="item-six"></a>
 ## VI. Test Your Installation
