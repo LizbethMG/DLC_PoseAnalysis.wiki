@@ -7,9 +7,10 @@ At one point, I felt like the stars ⭐ needed to align perfectly to get DeepLab
 - [II. Your GPU](#item-two)
 - [III. MCVS Install](#item-three)
 - [IV. CUDA Toolkit](#item-four)
-- [V. DeepLabCut](#item-five)
-- [VI. Test Your Installation](#item-six)
-- [VII. Configuration Examples](#item-seven)
+- [V. Tensorflow](#item-five)
+- [VI. DeepLabCut](#item-six)
+- [VII. Test Your Installation](#item-seven)
+- [VIII. Configuration Examples](#item-eight)
 
 <a id="item-one"></a>
 ## I. Introduction
@@ -71,20 +72,27 @@ nvidia-smi
 
 1. You can now find the CUDA version you need (identified in step III.1) from the [CUDA Toolkit Archive](https://developer.nvidia.com/cuda-toolkit-archive). When installing, choose the _Express_ installation.
 
-2. Identify tested tensorflow configurations for your CUDA version.
-
-    Knowing your CUDA version (step IV.1) refer to this [TensorFlow page](https://www.tensorflow.org/install/source?hl=fr#gpu) to identify the tested build configurations for Windows (TensorFlow, Python, and CUDA versions).   
-
-3. Add CUDA to Path
+2. Add CUDA to Path
     Press the Windows Key and search for "env". Select "Edit the system environment variables" from the results. Click on "Environment Variables…". In the System variables section, select PATH and click "Edit…". If PATH is not listed, click "New" to create it. Add the following directories to the PATH (replace the version number with the one you installed):
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\bin` <br>
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\libnvvp` <br>
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\extras\CUPTI\lib64` <br>
 `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.3\include` <br>
 
-4. Restart your computer. 
+3. Restart your computer.   
 
 <a id="item-five"></a>
+## V. Tensorflow Installation
+
+1. Identify tested tensorflow configurations for your CUDA version.
+
+    Knowing your CUDA version (step IV.1) refer to this [TensorFlow page](https://www.tensorflow.org/install/source?hl=fr#gpu) to identify the tested build configurations for Windows (TensorFlow, Python, and CUDA versions). If your identified CUDA version does not appear in the table (it's a superior version) then you will probably need to install tensorflow-cpu. Read carefully the next steps.
+
+> TensorFlow 2.10 was the last TensorFlow release that supported GPU on native-Windows.
+  _Starting with TensorFlow 2.11, you will need to install [TensorFlow in WSL2](https://tensorflow.org/install/pip#windows-%5Bwsl2%5D), or install tensorflow-cpu and, optionally, try the [TensorFlow-DirectML-Plugin](https://github.com/microsoft/tensorflow-directml-plugin#tensorflow-directml-plugin-)._ <br>
+  _Tensorflow-directml-plugin isn't supported for version 3.11 and later. More info [HERE](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-tensorflow-plugin) <br>_
+
+<a id="item-six"></a>
 ## V. DeepLabCut installation
 
 **IMPORTANT CONSIDERATION:** <br>
@@ -92,10 +100,6 @@ According to your Tensorflow version (STEP IV.2) you will need to follow a speci
 
 ### 1. Your required Tensorflow version >= TensorFlow 2.11 & Python version <= 3.10** <br>
   Copied from the [Tensorflow website](https://www.tensorflow.org/install/pip#windows-native_1) (May, 2024):
-
-> TensorFlow 2.10 was the last TensorFlow release that supported GPU on native-Windows.
-  _Starting with TensorFlow 2.11, you will need to install [TensorFlow in WSL2](https://tensorflow.org/install/pip#windows-%5Bwsl2%5D), or install tensorflow-cpu and, optionally, try the [TensorFlow-DirectML-Plugin](https://github.com/microsoft/tensorflow-directml-plugin#tensorflow-directml-plugin-)._ <br>
-  _Tensorflow-directml-plugin isn't supported for version 3.11 and later. More info [HERE](https://learn.microsoft.com/en-us/windows/ai/directml/gpu-tensorflow-plugin) <br>_
 
 The next steps assume you have already Anaconda installed. Open Anaconda prompt and copy the commands according to the chosen option.
 #### Option 1 Install with Tensorflow-DirectML-Plugin
@@ -118,8 +122,8 @@ If this is your case do instead:
 `python -m pip install tensorflow==[replace by your version number]` <br>
 `python -m pip install deeplabcut[gui]` <br>
 
-<a id="item-six"></a>
-## VI. Test Your Installation
+<a id="item-seven"></a>
+## VII. Test Your Installation
 Follow the [video](https://www.youtube.com/watch?v=IOWtKn3l33s) to check your install and open the Task Manager on Windows to monitor at the same time your GPU progress. This step uses a test script (not the GUI).
 
 ## VII. Run the software
@@ -133,8 +137,8 @@ Errors you might find under Windows and with the original testscript.py:
 * GPU timeout error >> `pip install tensorflow-directml --upgrade` More info [HERE](https://github.com/microsoft/tensorflow-directml/blob/directml/tensorflow/docs/Troubleshooting-Timeouts.md)
 * AttributeError of testscript: module ‘matplotlib.cm’ has no attribute ‘get_cmap’ >> `pip install matplotlib==3.7.3`
 
-<a id="item-seven"></a>
-## VII. Configuration Examples
+<a id="item-eight"></a>
+## VIII. Configuration Examples
 Configurations I have managed to install following these instructions:
 *  Config 1
    * GPU model: NVIDIA Quadro P1000
