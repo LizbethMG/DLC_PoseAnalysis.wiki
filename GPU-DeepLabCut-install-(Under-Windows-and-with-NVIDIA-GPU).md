@@ -49,7 +49,11 @@ If you are here is because your computer has an NVIDIA GPU.
 1. **Identify your compatible CUDA version.**
 
     Take note of your NVIDIA driver version for Windows and the maximum CUDA version it supports.
-    To check the driver version, open the terminal and type `nvidia-smi`. This command provides information about the NVIDIA GPU devices installed on your system. The NVIDIA driver version will be displayed at the top of the table (e.g., NVIDIA-SMI 546.12).  
+    To check the driver version, open the terminal and type 
+```bash
+nvidia-smi
+```
+ This command provides information about the NVIDIA GPU devices installed on your system. The NVIDIA driver version will be displayed at the top of the table (e.g., NVIDIA-SMI 546.12).  
    This command will also display a CUDA version, which is not necessarily the version installed, but rather the maximum version of CUDA that your installed NVIDIA driver supports. 
 
 2. **Visual Studio installation.**
